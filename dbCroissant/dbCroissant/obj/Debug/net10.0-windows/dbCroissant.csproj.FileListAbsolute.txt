@@ -1,0 +1,308 @@
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.exe
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll.config
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.deps.json
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.runtimeconfig.json
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.GenerateResource.cache
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfoInputs.cache
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfo.cs
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.CoreCompileInputs.cache
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\refint\dbCroissant.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.genruntimeconfig.cache
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\ref\dbCroissant.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Inicio.resources
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.dll
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.pdb
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.AssemblyReference.cache
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroiss.5BD6E215.Up2Date
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Perfil.resources
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Registro.resources
+C:\Users\Carlo\OneDrive\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Properties.Resources.resources
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.exe
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll.config
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.deps.json
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.runtimeconfig.json
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.pdb
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.AssemblyReference.cache
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Inicio.resources
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Perfil.resources
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Registro.resources
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Properties.Resources.resources
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.GenerateResource.cache
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfoInputs.cache
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfo.cs
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.CoreCompileInputs.cache
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroiss.5BD6E215.Up2Date
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\refint\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.genruntimeconfig.cache
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\ref\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.sourcelink.json
+C:\Users\Carlo\OneDrive\Desktop\trabajo de  yasser recuperacion\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Olvidé_mi_contraseña.resources
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.exe
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll.config
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.deps.json
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.runtimeconfig.json
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.pdb
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.AssemblyReference.cache
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Inicio.resources
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Olvidé_mi_contraseña.resources
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Perfil.resources
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Registro.resources
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Properties.Resources.resources
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.GenerateResource.cache
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfoInputs.cache
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfo.cs
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.CoreCompileInputs.cache
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.sourcelink.json
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroiss.5BD6E215.Up2Date
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\refint\dbCroissant.dll
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.genruntimeconfig.cache
+C:\Users\Rafael\Downloads\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\ref\dbCroissant.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.exe
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll.config
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.deps.json
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.runtimeconfig.json
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.pdb
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.AssemblyReference.cache
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Inicio.resources
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Olvidé_mi_contraseña.resources
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Perfil.resources
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Registro.resources
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Properties.Resources.resources
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.GenerateResource.cache
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfoInputs.cache
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfo.cs
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.CoreCompileInputs.cache
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.sourcelink.json
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroiss.5BD6E215.Up2Date
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\refint\dbCroissant.dll
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.genruntimeconfig.cache
+C:\Users\Carlo\Downloads\BelleCroisant\BelleCroisant\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\ref\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.exe
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll.config
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.deps.json
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.runtimeconfig.json
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\bin\Debug\net10.0-windows\Biblioteca_clase.pdb
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.AssemblyReference.cache
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Inicio.resources
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Olvidé_mi_contraseña.resources
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Perfil.resources
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pantallas.Registro.resources
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.Properties.Resources.resources
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.GenerateResource.cache
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfoInputs.cache
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.AssemblyInfo.cs
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.csproj.CoreCompileInputs.cache
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.sourcelink.json
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroiss.5BD6E215.Up2Date
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\refint\dbCroissant.dll
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.pdb
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\dbCroissant.genruntimeconfig.cache
+C:\Users\Carlo\OneDrive\Desktop\dbCroissant difinitivo\trabajo-yasser\dbCroissant\dbCroissant\obj\Debug\net10.0-windows\ref\dbCroissant.dll

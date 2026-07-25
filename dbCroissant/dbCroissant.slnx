@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Biblioteca_clase/Biblioteca_clase.csproj" />
+  <Project Path="dbCroissant/dbCroissant.csproj" />
+</Solution>
