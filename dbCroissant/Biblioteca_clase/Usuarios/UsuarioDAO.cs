@@ -1,21 +1,21 @@
-﻿using Microsoft.Data.SqlClient;
+﻿using Biblioteca_clase.DirecionUsuario;
+using Biblioteca_clase.Pedidos;
+using Microsoft.Data.SqlClient;
 using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Security.Cryptography;
 using System.Text;
-using static System.ComponentModel.Design.ObjectSelectorEditor;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
-namespace Biblioteca_clase.Usuarios 
+namespace Biblioteca_clase.Usuarios
 {
     public class UsuarioDAO : Conexion
     {
-
-        // metodo balidar el inisio de cesion
+        // metodo validar el inicio de sesion
         public Usuario ValidarYObtenerUsuario(string correo, string contrasenia)
         {
             Usuario usuario = null;
+
             using (SqlConnection conexion = Obtener_Conexion())
             {
                 conexion.Open();
@@ -23,12 +23,11 @@ namespace Biblioteca_clase.Usuarios
 
                 using (SqlCommand cmd = new SqlCommand(consulta, conexion))
                 {
-                    // AQUÍ ENCRIPTAMOS LA CONTRASEÑA QUE ESCRIBIÓ EL USUARIO EN EL LOGIN
                     string contrasenaCifrada = Encriptar_Contraseña(contrasenia);
 
                     cmd.CommandType = CommandType.Text;
                     cmd.Parameters.AddWithValue("@correo", correo);
-                    cmd.Parameters.AddWithValue("@contrasenia", contrasenaCifrada); // <-- Comparamos contra la cifrada
+                    cmd.Parameters.AddWithValue("@contrasenia", contrasenaCifrada);
 
                     using (SqlDataReader reader = cmd.ExecuteReader())
                     {
@@ -48,26 +47,25 @@ namespace Biblioteca_clase.Usuarios
                         }
                     }
                 }
-            }
+            } // conexión cerrada aquí
+
             if (usuario != null)
             {
-                // Instanciamos el DAO de direcciones que acabas de crear
-                Biblioteca_clase.Direcciones.DireccionDAO dirDao = new Biblioteca_clase.Direcciones.DireccionDAO();
-
-                // Ejecutamos la consulta con INNER JOIN y guardamos el resultado en el usuario
-                usuario.Direcciones = dirDao.ObtenerDireccionesPorUsuario(usuario.UsuarioID);
+                DireccionUsuarioDAO direccionDAO = new DireccionUsuarioDAO();
+                usuario.Direciones = direccionDAO.Odtenerdirecion(usuario.UsuarioID);
             }
-            // pedidos
+
             if (usuario != null)
             {
-                // Carga de direcciones existente
-                Biblioteca_clase.Direcciones.DireccionDAO dirDao = new Biblioteca_clase.Direcciones.DireccionDAO();
-                usuario.Direcciones = dirDao.ObtenerDireccionesPorUsuario(usuario.UsuarioID);
+                // cargar direcciones del usuario
+                DireccionUsuarioDAO direccionDAO = new DireccionUsuarioDAO();
+                usuario.Direciones = direccionDAO.Odtenerdirecion(usuario.UsuarioID);
 
-                // ¡NUEVO!: Carga de historial de pedidos
-                Biblioteca_clase.Pedidos.PedidoDAO pedDao = new Biblioteca_clase.Pedidos.PedidoDAO();
-                usuario.Pedidos = pedDao.ObtenerPedidosPorUsuario(usuario.UsuarioID);
+                // cargar pedidos del usuario
+                PedidoDAO pedidoDAO = new PedidoDAO();
+                usuario.Pedidos = pedidoDAO.ObtenerPedidosPorUsuario(usuario.UsuarioID);
             }
+
             return usuario;
         }
 
@@ -85,11 +83,10 @@ namespace Biblioteca_clase.Usuarios
 
                 using (SqlCommand guardardatos = new SqlCommand(consulta, conexion))
                 {
-                    // AQUÍ ENCRIPTAMOS LA CONTRASEÑA ANTES DE GUARDARLA
                     string contrasenaCifrada = Encriptar_Contraseña(usuario.Contrasena);
 
                     guardardatos.Parameters.AddWithValue("@Correo", usuario.Correo);
-                    guardardatos.Parameters.AddWithValue("@Contrasena", contrasenaCifrada); // <-- Pasamos la cifrada
+                    guardardatos.Parameters.AddWithValue("@Contrasena", contrasenaCifrada);
                     guardardatos.Parameters.AddWithValue("@Nombre", usuario.Nombre);
                     guardardatos.Parameters.AddWithValue("@Apellido", usuario.Apellido);
                     guardardatos.Parameters.AddWithValue("@Numero", (object?)usuario.Numero ?? DBNull.Value);
@@ -102,35 +99,28 @@ namespace Biblioteca_clase.Usuarios
             return nuevoId;
         }
 
-        // metodo para atualisar usuarios
+        // metodo para actualizar usuarios
         public void ActualizarUsuario(string correo, string nombre, string apellido, string numero, bool suscrip, string Imagen_perfil)
         {
-
             using (SqlConnection connection = Obtener_Conexion())
             {
                 connection.Open();
-                string consulta = "UPDATE Usuario SET Correo = @correo, Imagen_perfil =@Imagen_perfil, Nombre = @nombre, Apellido = @apellido, Numero = @numero, Suscripcion = @suscripcion WHERE Correo = @correo;";
+                string consulta = "UPDATE Usuario SET Correo = @correo, Imagen_perfil = @Imagen_perfil, Nombre = @nombre, Apellido = @apellido, Numero = @numero, Suscripcion = @suscripcion WHERE Correo = @correo;";
 
-                try
+                using (SqlCommand command = new SqlCommand(consulta, connection))
                 {
-                    using (SqlCommand command = new SqlCommand(consulta, connection))
-                    {
-                        command.Parameters.AddWithValue("@correo", correo);
-                        command.Parameters.AddWithValue("@nombre", nombre);
-                        command.Parameters.AddWithValue("@apellido", apellido);
-                        command.Parameters.AddWithValue("@numero", numero);
-                        command.Parameters.AddWithValue("@suscripcion", suscrip);
-                        command.Parameters.AddWithValue("@Imagen_perfil", Imagen_perfil);
-                        command.ExecuteNonQuery();
-                    }
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("Error al actualizar: " + ex.Message);
+                    command.Parameters.AddWithValue("@correo", correo);
+                    command.Parameters.AddWithValue("@nombre", nombre);
+                    command.Parameters.AddWithValue("@apellido", apellido);
+                    command.Parameters.AddWithValue("@numero", numero);
+                    command.Parameters.AddWithValue("@suscripcion", suscrip);
+                    command.Parameters.AddWithValue("@Imagen_perfil", Imagen_perfil);
+                    command.ExecuteNonQuery();
                 }
             }
         }
-        // metodo para cambiar la contraceña
+
+        // metodo para cambiar la contraseña
         public bool ActualizarContrasena(string correo, string nuevaContrasena)
         {
             int filasAfectadas;
@@ -141,11 +131,10 @@ namespace Biblioteca_clase.Usuarios
 
                 using (SqlCommand cmd = new SqlCommand(consulta, conexion))
                 {
-                    // AQUÍ ENCRIPTAMOS LA NUEVA CONTRASEÑA
                     string contrasenaCifrada = Encriptar_Contraseña(nuevaContrasena);
 
                     cmd.CommandType = CommandType.Text;
-                    cmd.Parameters.AddWithValue("@contrasena", contrasenaCifrada); // <-- Guardamos la cifrada
+                    cmd.Parameters.AddWithValue("@contrasena", contrasenaCifrada);
                     cmd.Parameters.AddWithValue("@correo", correo);
 
                     filasAfectadas = cmd.ExecuteNonQuery();
@@ -153,22 +142,24 @@ namespace Biblioteca_clase.Usuarios
             }
             return filasAfectadas > 0;
         }
-        // metodo para que el coreo no se repita y que 
-        public bool validarcorreo(string correo) 
-        { 
+
+        // metodo para que el correo no se repita
+        public bool validarcorreo(string correo)
+        {
             using (SqlConnection conexion = Obtener_Conexion())
             {
                 conexion.Open();
-                string consulata = "SELECT COUNT(*) FROM Usuario WHERE Correo= @Email";
+                string consulata = "SELECT COUNT(*) FROM Usuario WHERE Correo = @Email";
 
                 using (SqlCommand cmd = new SqlCommand(consulata, conexion))
                 {
                     cmd.Parameters.AddWithValue("@Email", correo);
                     int cantidad = (int)cmd.ExecuteScalar();
-                    return cantidad > 0;  
+                    return cantidad > 0;
                 }
             }
         }
+
         // metodo para cifrar la contraseña 
         public string Encriptar_Contraseña(string contraceña)
         {
@@ -178,6 +169,5 @@ namespace Biblioteca_clase.Usuarios
                 return Convert.ToBase64String(bytes);
             }
         }
-
     }
 }

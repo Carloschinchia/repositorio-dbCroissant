@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "H4J2oQyTxW4=",
+  "dgSpecHash": "krMJgj7B/aA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj",
+  "projectFilePath": "C:\\Users\\Carlo\\OneDrive\\Imágenes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Carlo\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.13\\microsoft.bcl.cryptography.9.0.13.nupkg.sha512",
     "C:\\Users\\Carlo\\.nuget\\packages\\microsoft.data.sqlclient\\7.0.2\\microsoft.data.sqlclient.7.0.2.nupkg.sha512",

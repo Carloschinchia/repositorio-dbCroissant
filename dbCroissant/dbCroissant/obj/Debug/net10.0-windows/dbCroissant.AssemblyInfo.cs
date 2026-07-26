@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("dbCroissant")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+418127a0c0430563d1b1fafa27113a5a6804c74a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0d1bb63deb02ba108b71f1b7daff870cd820550")]
 [assembly: System.Reflection.AssemblyProductAttribute("dbCroissant")]
 [assembly: System.Reflection.AssemblyTitleAttribute("dbCroissant")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

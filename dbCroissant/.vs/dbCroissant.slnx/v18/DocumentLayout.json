@@ -1,22 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\",
+  "WorkspaceRootPath": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|c:\\users\\carlo\\onedrive\\desktop\\dbcroissant difinitivo\\trabajo-yasser\\dbcroissant\\dbcroissant\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|solutionrelative:dbcroissant\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|c:\\users\\carlo\\onedrive\\im\u00E1genes\\dbcroissant difinitivo\\trabajo-yasser\\dbcroissant\\dbcroissant\\pantallas\\olvid\u00E9_mi_contrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|solutionrelative:dbcroissant\\pantallas\\olvid\u00E9_mi_contrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|c:\\users\\carlo\\onedrive\\desktop\\dbcroissant difinitivo\\trabajo-yasser\\dbcroissant\\dbcroissant\\pantallas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|c:\\users\\carlo\\onedrive\\im\u00E1genes\\dbcroissant difinitivo\\trabajo-yasser\\dbcroissant\\dbcroissant\\pantallas\\olvid\u00E9_mi_contrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|solutionrelative:dbcroissant\\pantallas\\olvid\u00E9_mi_contrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|c:\\users\\carlo\\onedrive\\im\u00E1genes\\dbcroissant difinitivo\\trabajo-yasser\\dbcroissant\\dbcroissant\\pantallas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|solutionrelative:dbcroissant\\pantallas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbcroissant\\pantallas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbcroissant\\pantallas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|solutionrelative:dbcroissant\\pantallas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbcroissant\\pantallas\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbcroissant\\pantallas\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|solutionrelative:dbcroissant\\pantallas\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbcroissant\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{710E3210-7772-76C7-C5B2-7D96AC674C4C}|dbCroissant\\dbCroissant.csproj|solutionrelative:dbcroissant\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,60 +34,88 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Inicio.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\Inicio.cs",
+              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\Inicio.cs",
               "RelativeDocumentMoniker": "dbCroissant\\Inicio.cs",
-              "ToolTip": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\Inicio.cs [Dise\u00F1o]",
-              "RelativeToolTip": "dbCroissant\\Inicio.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\Carlo\\Downloads\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\Inicio.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\Inicio.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-13T22:53:33.404Z",
+              "WhenOpened": "2026-07-26T14:14:35.462Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Registro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs",
+              "RelativeDocumentMoniker": "dbCroissant\\pantallas\\Registro.cs",
+              "ToolTip": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "dbCroissant\\pantallas\\Registro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T14:14:32.399Z",
               "IsPinned": true,
               "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Perfil.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Perfil.cs",
+              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Perfil.cs",
               "RelativeDocumentMoniker": "dbCroissant\\pantallas\\Perfil.cs",
-              "ToolTip": "C:\\Users\\Carlo\\Downloads\\BelleCroisant\\BelleCroisant\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Perfil.cs [Dise\u00F1o]",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\BelleCroisant\\BelleCroisant\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Perfil.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Perfil.cs [Dise\u00F1o]",
+              "RelativeToolTip": "dbCroissant\\pantallas\\Perfil.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-17T22:30:55.472Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Registro.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs",
-              "RelativeDocumentMoniker": "dbCroissant\\pantallas\\Registro.cs",
-              "ToolTip": "C:\\Users\\Carlo\\Downloads\\BelleCroisant\\BelleCroisant\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs [Design]",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\BelleCroisant\\BelleCroisant\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-25T15:07:46.017Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "WhenOpened": "2026-07-26T14:14:30.091Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Registro.cs",
-              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs",
-              "RelativeDocumentMoniker": "dbCroissant\\pantallas\\Registro.cs",
-              "ToolTip": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs",
-              "RelativeToolTip": "dbCroissant\\pantallas\\Registro.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAYwIsAAAAYAAAAAAAAAA==",
+              "Title": "Olvid\u00E9_mi_contrase\u00F1a.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs",
+              "RelativeDocumentMoniker": "dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs",
+              "ToolTip": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs [Dise\u00F1o]",
+              "RelativeToolTip": "dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-25T21:04:08.66Z"
+              "WhenOpened": "2026-07-26T14:14:26.547Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Olvid\u00E9_mi_contrase\u00F1a.cs",
+              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs",
+              "RelativeDocumentMoniker": "dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs",
+              "ToolTip": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs",
+              "RelativeToolTip": "dbCroissant\\pantallas\\Olvid\u00E9_mi_contrase\u00F1a.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAiwIUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T15:28:28.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Registro.cs",
+              "DocumentMoniker": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs",
+              "RelativeDocumentMoniker": "dbCroissant\\pantallas\\Registro.cs",
+              "ToolTip": "C:\\Users\\Carlo\\OneDrive\\Im\u00E1genes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\dbCroissant\\pantallas\\Registro.cs",
+              "RelativeToolTip": "dbCroissant\\pantallas\\Registro.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAgwHwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T15:25:22.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             }
           ]
         }

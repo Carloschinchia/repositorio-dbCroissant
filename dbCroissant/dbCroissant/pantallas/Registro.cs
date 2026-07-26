@@ -33,6 +33,7 @@ namespace dbCroissant.pantallas
             string contraceña = textBoxcontarseña.Text;
             string verificacion = textBoxverificasioncontarseña.Text;
             string respuesta = textBoxRespuesta.Text.Trim();
+            string imagenmm = @"C:\Users\Carlo\Downloads\perfil.jpg";
 
             // Validación: nombre obligatorio
             if (string.IsNullOrWhiteSpace(nombres))
@@ -122,6 +123,7 @@ namespace dbCroissant.pantallas
                 Correo = correo,
                 Suscripcion = checkBoxSuscripcion.Checked,
                 Contrasena = contraceña,
+                Imagen_perfil = imagenmm
             };
 
             // 2. Insertar el usuario y obtener su Id nuevo

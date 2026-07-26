@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj": {}
+    "C:\\Users\\Carlo\\OneDrive\\Imágenes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj": {
+    "C:\\Users\\Carlo\\OneDrive\\Imágenes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj",
+        "projectUniqueName": "C:\\Users\\Carlo\\OneDrive\\Imágenes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj",
         "projectName": "Biblioteca_clase",
-        "projectPath": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj",
+        "projectPath": "C:\\Users\\Carlo\\OneDrive\\Imágenes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\Biblioteca_clase.csproj",
         "packagesPath": "C:\\Users\\Carlo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Carlo\\OneDrive\\Desktop\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\obj\\",
+        "outputPath": "C:\\Users\\Carlo\\OneDrive\\Imágenes\\dbCroissant difinitivo\\trabajo-yasser\\dbCroissant\\Biblioteca_clase\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Carlo\\AppData\\Roaming\\NuGet\\NuGet.Config",

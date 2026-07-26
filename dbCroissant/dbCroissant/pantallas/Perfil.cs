@@ -1,5 +1,5 @@
-﻿using Biblioteca_clase.Direcciones;
-using Biblioteca_clase.Usuarios;
+﻿using Biblioteca_clase.Usuarios;
+using Biblioteca_clase.DirecionUsuario;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -16,8 +16,14 @@ namespace dbCroissant.pantallas
         private Usuario usuario;
         private int contadorCampos = 0;
         private bool prefiereDomicilioInicial = false;
-        private bool cargandoDatos = true; // Empieza en true
+        private bool cargandoDatos = true;
 
+        // id de la direccion de casa y trabajo, para saber si insertar o actualizar
+        private int direccionCasaId = 0;
+        private int direccionTrabajoId = 0;
+
+        // lista de los textbox extra con su id de direccion
+        private List<(TextBox textBox, int direccionUsuarioId)> direccionesExtra = new List<(TextBox, int)>();
 
         public Perfil(Usuario usuarioValidado)
         {
@@ -41,50 +47,26 @@ namespace dbCroissant.pantallas
             textBoxNumero.Text = usuario.Numero ?? "";
             checkBoxsucrision.Checked = usuario.Suscripcion;
 
-            // 2. Cargar imagen de perfil existente (Corrección de llaves aquí)
+            // 2. Cargar imagen de perfil existente
             if (!string.IsNullOrEmpty(usuario.Imagen_perfil))
             {
                 if (System.IO.File.Exists(usuario.Imagen_perfil))
                 {
                     pictureBoximagen.Image = Image.FromFile(usuario.Imagen_perfil);
                     pictureBoximagen.SizeMode = PictureBoxSizeMode.Zoom;
-                    rutaImagenSeleccionada = usuario.Imagen_perfil; // Guardamos la ruta actual
+                    rutaImagenSeleccionada = usuario.Imagen_perfil;
                 }
             }
 
+            // 3. Preferencia de entrega (Delivery vs Pickup)
+            bool prefiereDomicilio = usuario.Direciones != null &&
+                                      usuario.Direciones.Exists(d =>
+                                          d.Preferida &&
+                                          (string.Equals(d.Tipo_Direccion, "casa", StringComparison.OrdinalIgnoreCase) ||
+                                           string.Equals(d.Tipo_Direccion, "trabajo", StringComparison.OrdinalIgnoreCase)));
 
-
-            bool prefiereDomicilio = false;
-            
-
-            // 3. Recorremos las direcciones del usuario
-            if (usuario.Direcciones != null)
-            {
-                foreach (var dir in usuario.Direcciones)
-                {
-                    string tipoLimpio = dir.TipoEntrega.Trim().ToLower();
-
-                    if (tipoLimpio == "casa")
-                    {
-                        textBoxHome.Text = dir.DireccionCompleta;
-                        if (dir.Preferida)
-                        {
-                            lblHome.Text += " ★";
-                            prefiereDomicilio = true;
-                        }
-                    }
-                    else if (tipoLimpio == "trabajo")
-                    {
-                        textBoxWork.Text = dir.DireccionCompleta;
-                        if (dir.Preferida)
-                        {
-                            lblWork.Text += " ★";
-                            prefiereDomicilio = true;
-                        }
-                    }
-                }
-            }
             prefiereDomicilioInicial = prefiereDomicilio;
+
             if (prefiereDomicilioInicial)
             {
                 radioButtonDelivery.Checked = true;
@@ -96,6 +78,34 @@ namespace dbCroissant.pantallas
                 radioButtonDelivery.Checked = false;
             }
 
+            // 3.5 cargar direcciones en los textbox
+            var casa = usuario.Direciones?.Find(d => string.Equals(d.Tipo_Direccion, "casa", StringComparison.OrdinalIgnoreCase));
+            var trabajo = usuario.Direciones?.Find(d => string.Equals(d.Tipo_Direccion, "trabajo", StringComparison.OrdinalIgnoreCase));
+
+            if (casa != null)
+            {
+                textBoxHome.Text = FormatearDireccion(casa);
+                direccionCasaId = casa.Direccion_Usuario_id;
+            }
+
+            if (trabajo != null)
+            {
+                textBoxWork.Text = FormatearDireccion(trabajo);
+                direccionTrabajoId = trabajo.Direccion_Usuario_id;
+            }
+
+            // direcciones extra que no son casa ni trabajo
+            var extras = usuario.Direciones?.FindAll(d =>
+                !string.Equals(d.Tipo_Direccion, "casa", StringComparison.OrdinalIgnoreCase) &&
+                !string.Equals(d.Tipo_Direccion, "trabajo", StringComparison.OrdinalIgnoreCase));
+
+            if (extras != null)
+            {
+                foreach (var extra in extras)
+                {
+                    AgregarCampoDireccionExtra(extra);
+                }
+            }
 
             // 4. Historial de pedidos cargado en el DataGridView
             dataGridViewtabla.DataSource = null;
@@ -117,7 +127,31 @@ namespace dbCroissant.pantallas
             }
         }
 
+        // metodo para pasar una direccion a una sola linea de texto
+        private string FormatearDireccion(DireccionUsuario d)
+        {
+            if (d == null) return "";
+            return $"{d.Calle}, {d.Nombre_ciudad}, {d.Codigo_postal}, {d.Nombre_pais}";
+        }
+
+        // metodo para separar la linea de texto en calle, ciudad, codigo postal y pais
+        private (string calle, string ciudad, string codigoPostal, string pais) ParsearLinea(string texto)
+        {
+            var partes = texto.Split(',');
+            string calle = partes.Length > 0 ? partes[0].Trim() : "";
+            string ciudad = partes.Length > 1 ? partes[1].Trim() : "";
+            string cp = partes.Length > 2 ? partes[2].Trim() : "";
+            string pais = partes.Length > 3 ? partes[3].Trim() : "";
+            return (calle, ciudad, cp, pais);
+        }
+
         private void buttonDireccion_Click(object sender, EventArgs e)
+        {
+            AgregarCampoDireccionExtra(null);
+        }
+
+        // metodo para crear un textbox de direccion extra
+        private void AgregarCampoDireccionExtra(DireccionUsuario direccionExistente)
         {
             Label nuevaEtiqueta = new Label();
             nuevaEtiqueta.Text = $"Extra {contadorCampos + 1}:";
@@ -129,6 +163,12 @@ namespace dbCroissant.pantallas
             nuevoTextBox.Left = textBoxHome.Left;
             nuevoTextBox.Top = nuevaEtiqueta.Top;
             nuevoTextBox.Size = new Size(textBoxHome.Width, textBoxHome.Height);
+            nuevoTextBox.TextChanged += (s, ev) => Activar(usuario);
+
+            if (direccionExistente != null)
+            {
+                nuevoTextBox.Text = FormatearDireccion(direccionExistente);
+            }
 
             this.panel1.Controls.Add(nuevaEtiqueta);
             this.panel1.Controls.Add(nuevoTextBox);
@@ -136,15 +176,17 @@ namespace dbCroissant.pantallas
             this.panel1.AutoScrollMinSize = new Size(0, nuevoTextBox.Bottom);
             this.panel1.ScrollControlIntoView(nuevoTextBox);
 
+            direccionesExtra.Add((nuevoTextBox, direccionExistente?.Direccion_Usuario_id ?? 0));
+
             contadorCampos++;
         }
+
         private void Activar(Usuario usuario)
         {
             if (usuario == null || cargandoDatos) return;
 
             bool cambioControlEntrega = radioButtonDelivery.Checked != prefiereDomicilioInicial;
 
-            // Se activa si cambió algún texto, la suscripción O si la ruta de la imagen cambió
             if (textBoxNombre.Text != usuario.Nombre ||
                 textBoxApellido.Text != usuario.Apellido ||
                 textBoxcorreo.Text != usuario.Correo ||
@@ -172,13 +214,12 @@ namespace dbCroissant.pantallas
                 pictureBoximagen.Image = Image.FromFile(buscarImagen.FileName);
                 pictureBoximagen.SizeMode = PictureBoxSizeMode.Zoom;
 
-                // Guardar la ruta física del archivo
                 rutaImagenSeleccionada = buscarImagen.FileName;
 
-                // Forzar la validación para activar el botón guardar tras elegir imagen
                 Activar(usuario);
             }
         }
+
         private void buttonGuardar_Click(object sender, EventArgs e)
         {
             if (string.IsNullOrEmpty(rutaImagenSeleccionada))
@@ -187,34 +228,67 @@ namespace dbCroissant.pantallas
                 return;
             }
 
-            UsuarioDAO usuarioDAO = new UsuarioDAO();
-            usuarioDAO.ActualizarUsuario(
-                textBoxcorreo.Text,
-                textBoxNombre.Text,
-                textBoxApellido.Text,
-                textBoxNumero.Text,
-                checkBoxsucrision.Checked,
-                rutaImagenSeleccionada
-            );
+            try
+            {
+                UsuarioDAO usuarioDAO = new UsuarioDAO();
+                usuarioDAO.ActualizarUsuario(
+                    textBoxcorreo.Text,
+                    textBoxNombre.Text,
+                    textBoxApellido.Text,
+                    textBoxNumero.Text,
+                    checkBoxsucrision.Checked,
+                    rutaImagenSeleccionada
+                );
 
-            MessageBox.Show("Se actualizó con éxito", "Éxito");
+                DireccionUsuarioDAO direccionDAO = new DireccionUsuarioDAO();
 
-            // Actualizar el objeto local para simular la persistencia en esta sesión
-            usuario.Nombre = textBoxNombre.Text;
-            usuario.Apellido = textBoxApellido.Text;
-            usuario.Numero = textBoxNumero.Text;
-            usuario.Suscripcion = checkBoxsucrision.Checked;
-            usuario.Imagen_perfil = rutaImagenSeleccionada;
-            prefiereDomicilioInicial = radioButtonDelivery.Checked;
-            Activar(usuario);
+                // guardar si prefiere delivery o pickup
+                direccionDAO.ActualizarPreferenciaEntrega(usuario.UsuarioID, radioButtonDelivery.Checked);
+
+                // guardar direccion de casa
+                if (!string.IsNullOrWhiteSpace(textBoxHome.Text))
+                {
+                    var (calle, ciudad, cp, pais) = ParsearLinea(textBoxHome.Text);
+                    direccionDAO.GuardarDireccion(direccionCasaId, usuario.UsuarioID, "casa", calle, ciudad, cp, pais);
+                }
+
+                // guardar direccion de trabajo
+                if (!string.IsNullOrWhiteSpace(textBoxWork.Text))
+                {
+                    var (calle, ciudad, cp, pais) = ParsearLinea(textBoxWork.Text);
+                    direccionDAO.GuardarDireccion(direccionTrabajoId, usuario.UsuarioID, "trabajo", calle, ciudad, cp, pais);
+                }
+
+                // guardar direcciones extra
+                foreach (var (textBox, id) in direccionesExtra)
+                {
+                    if (!string.IsNullOrWhiteSpace(textBox.Text))
+                    {
+                        var (calle, ciudad, cp, pais) = ParsearLinea(textBox.Text);
+                        direccionDAO.GuardarDireccion(id, usuario.UsuarioID, "otro", calle, ciudad, cp, pais);
+                    }
+                }
+
+                MessageBox.Show("Se actualizó con éxito", "Éxito");
+
+                usuario.Nombre = textBoxNombre.Text;
+                usuario.Apellido = textBoxApellido.Text;
+                usuario.Numero = textBoxNumero.Text;
+                usuario.Suscripcion = checkBoxsucrision.Checked;
+                usuario.Imagen_perfil = rutaImagenSeleccionada;
+                prefiereDomicilioInicial = radioButtonDelivery.Checked;
+                Activar(usuario);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al guardar los cambios: " + ex.Message, "Error");
+            }
         }
-
 
         private void textBoxNombre_TextChanged(object sender, EventArgs e)
         {
             Activar(usuario);
         }
-
 
         private void buttonRegresar_Click(object sender, EventArgs e)
         {
